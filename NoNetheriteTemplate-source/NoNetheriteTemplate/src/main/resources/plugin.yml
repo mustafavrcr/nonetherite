@@ -1,6 +1,0 @@
-name: NoNetheriteTemplate
-version: 1.0.0
-main: com.example.nonetheritetemplate.NoNetheriteTemplate
-api-version: '1.21.11'
-author: OpenAI
-description: Allows diamond equipment to be upgraded to netherite without a Netherite Upgrade Smithing Template.
