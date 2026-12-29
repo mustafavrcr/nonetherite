@@ -1,0 +1,15 @@
+BUILD ON GITHUB (no Maven installation needed on your PC)
+
+1. Create a new repository on https://github.com (for example: NoNetheriteTemplate).
+2. Extract this ZIP.
+3. Upload the CONTENTS of this folder to the root of your GitHub repository.
+   Make sure pom.xml, src/, and .github/ are at the repository root.
+4. Commit the files (use Add file > Upload files, or GitHub Desktop).
+5. Open the repository's Actions tab. The workflow named "Build Paper plugin" runs automatically.
+6. When it finishes successfully, open the completed workflow run, scroll to Artifacts,
+   and download "plugin-jar". Extract it to get the .jar file.
+
+You can also run the workflow manually from Actions > Build Paper plugin > Run workflow.
+
+The plugin adds template-free upgrades for the nine diamond tools/armor pieces. The input
+must be diamond equipment, so Netherite equipment cannot be upgraded by these recipes.
